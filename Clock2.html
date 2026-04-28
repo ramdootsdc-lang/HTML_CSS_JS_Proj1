@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Advanced Floating Clock</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="clockContainer">
+        <div id="header">⏰ Drag Me</div>
+
+        <div class="clock-block">
+            <div class="time" id="localTime"></div>
+            <div class="date" id="localDate"></div>
+            <div class="zone">Local</div>
+        </div>
+
+        <div class="clock-block">
+            <div class="time" id="utcTime"></div>
+            <div class="zone">UTC</div>
+        </div>
+
+        <label>Transparency</label>
+        <input type="range" id="opacityControl" min="0.2" max="1" step="0.1" value="0.8">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,22 @@
+body {
+    margin: 0;
+    background: transparent;
+    overflow: hidden;
+}
+
+#clockContainer {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background: rgba(0, 0, 0, 0.6);
+    padding: 15px 25px;
+    border-radius: 10px;
+    backdrop-filter: blur(10px);
+}
+
+#clock {
+    color: #00ffcc;
+    font-size: 28px;
+    font-family: monospace;
+    letter-spacing: 2px;
+}
