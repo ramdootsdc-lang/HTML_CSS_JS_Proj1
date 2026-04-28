@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>UP Govt User Registration</title>
+    <link rel="stylesheet" href="feedbakst.css">
+</head>
+
+<body>
+
+    <div class="container" onclick="changeColor(event)">
+        <h2>User Registration</h2>
+
+        <form id="userForm">
+            <input type="text" id="name" placeholder="Full Name" required>
+
+            <input type="email" id="email" placeholder="Email (@up.gov.in)" required>
+
+            <textarea id="address" placeholder="Address" required></textarea>
+
+            <div class="password-box">
+                <input type="password" id="password" placeholder="Password" required>
+                <span id="togglePassword">👁️</span>
+            </div>
+
+            <div id="strength"></div>
+
+            <button type="submit">Submit</button>
+        </form>
+
+        <div id="otpSection" class="hidden">
+            <input type="text" id="otp" placeholder="Enter OTP">
+            <button id="verifyOtp">Verify OTP</button>
+        </div>
+
+        <p id="message"></p>
+    </div>
+
+    <script src="feedbacksc.js"></script>
+</body>
+
+</html>
